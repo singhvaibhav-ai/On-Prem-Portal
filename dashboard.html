@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CuraBuddy | Internal Portal</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="logo"><span>CB</span> CuraBuddy</div>
+      <div class="menu-item active">Dashboard</div>
+      <div class="menu-item">Patients</div>
+      <div class="menu-item">Doctors</div>
+      <div class="menu-item">Appointments</div>
+      <div class="menu-item">Settings</div>
+      <div style="margin-top: auto; font-size: 12px; opacity: 0.8">
+        v1.0.2 (On-Prem Build)
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="header">
+        <div>
+          <h1 style="margin: 0">Hospital Overview</h1>
+          <p style="margin: 5px 0 0; color: #64748b">Welcome back, Dr. Admin</p>
+        </div>
+        <div class="badge">🟢 Secure Intranet Connection</div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Total Patients</h3>
+          <div class="number">1,284</div>
+        </div>
+        <div class="card">
+          <h3>Today's OPD</h3>
+          <div class="number">42</div>
+        </div>
+        <div class="card" style="border-left-color: #ef4444">
+          <h3>Critical Alerts</h3>
+          <div class="number">03</div>
+        </div>
+        <div class="card">
+          <h3>Available Doctors</h3>
+          <div class="number">18</div>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <h2>Recent Admissions</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Patient Name</th>
+              <th>ID</th>
+              <th>Department</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Rahul Sharma</td>
+              <td>#CB-8892</td>
+              <td>Cardiology</td>
+              <td><span class="status critical">Critical</span></td>
+            </tr>
+            <tr>
+              <td>Sneha Gupta</td>
+              <td>#CB-8893</td>
+              <td>General Medicine</td>
+              <td><span class="status stable">Stable</span></td>
+            </tr>
+            <tr>
+              <td>Vikram Singh</td>
+              <td>#CB-8894</td>
+              <td>Orthopedics</td>
+              <td><span class="status stable">Stable</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
